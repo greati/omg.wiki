@@ -45,4 +45,4 @@ The scene background.
 - solid
     - **color**
 - gradient
-    - **colors**: up to 4 colors (more than that will be ignored)
+    - **colors**: up to 4 colors (more than that will be ignored), given clock-wise from the top left corner. Less than 4 colors will make the last one to be repeated in the remaining corners.

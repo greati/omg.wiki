@@ -1,0 +1,48 @@
+# YAML omg Raytracer
+
+This document describes the YAML description of the **omg** raytracer.
+
+## A quick-start example
+
+```yaml
+raytracer:
+    camera:
+        width: 800
+        height: 600
+    background:
+        type: solid
+        color: [255, 0, 0]
+```
+
+## Syntax
+
+### raytracer
+This is the main section of the description. It has all top level
+elements to produce a 3D image, like camera and background. The quick-start
+example is a good view of this construction.
+
+#### Attributes
+- **camera**
+- **background**
+
+### camera
+
+This represents a camera.
+
+#### Attributes
+- **type** (not yet supported)
+- **width**: the image width
+- **height**: the image height
+
+### background
+
+The scene background.
+
+#### Attributes
+- **type**: [solid | gradient]
+
+#### Type-specific attributes
+- solid
+    - **color**
+- gradient
+    - **colors**: up to 4 colors (more than that will be ignored)

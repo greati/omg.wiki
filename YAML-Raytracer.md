@@ -30,10 +30,24 @@ example is a good view of this construction.
 This represents a camera.
 
 #### Attributes
-- **type** (not yet supported)
+- **type**: [orthographic | perspective]
 - **width**: the image width
 - **height**: the image height
+- **position**: camera location
+- **target**: direction to which the camera is looking
+- **up**: vector normal to the top of the camera
 
+#### Type-specific attributes
+- orthographic
+    - **vdims**: l r b t
+- perspective
+    - defining the field of view
+        - **fdist**: focal distance
+        - **v_angle**: vertical angle of view
+        - *aspect_ratio*: the aspect ratio, otherwise computed as width/height
+    - defining the view port
+        - **fdist**: focal distance
+        - **vpdims**: l r b t
 ### background
 
 The scene background.

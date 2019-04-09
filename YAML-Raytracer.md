@@ -45,7 +45,6 @@ This represents a camera.
 #### Type-specific attributes
 - orthographic
     - **vdims**: l r b t
-    - **fdist**: focal distance
 - perspective
     - defining the field of view
         - **fdist**: focal distance

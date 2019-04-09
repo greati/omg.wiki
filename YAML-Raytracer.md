@@ -9,6 +9,11 @@ raytracer:
     camera:
         width: 800
         height: 600
+        position: [0.0, 0.0, 0.0]       
+        target: [0.0, 0.0, -10.0]       
+        up: [0.0, 1.0, 1.0]    
+        fdist: 1.0             
+        v_angle: 45.0
     background:
         type: solid
         color: [255, 0, 0]

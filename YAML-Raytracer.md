@@ -41,6 +41,7 @@ This represents a camera.
 - **position**: camera location
 - **target**: direction to which the camera is looking
 - **up**: vector normal to the top of the camera
+- *view_normal*: the normal vector with respect to the view plane (for oblique views)
 
 #### Type-specific attributes
 - orthographic

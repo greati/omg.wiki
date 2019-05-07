@@ -84,9 +84,22 @@ The scene background.
 ### scene
 The scene elements.
 
-#### Attributes
-- **objects**
-- **materials**
+#### materials
+- **type**: [flat]
+
+##### Type-specific attributes
+- flat
+    - color: the material color
+
+#### objects
+
+- **type**: [sphere]
+- **material**: a label of some declared material
+
+##### Type-specific attributes
+- sphere
+    - radius: radius (float)
+    - center: a vector
 
 ### settings
 Running settings of the raytracer.

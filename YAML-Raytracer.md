@@ -87,3 +87,14 @@ The scene elements.
 #### Attributes
 - **objects**
 - **materials**
+
+### settings
+Running settings of the raytracer.
+
+#### integrators
+The integrators to be run over the description. At least the following attributes must be specified:
+- **type**: [flat | normal_map | depth]
+##### Type-specific attributes
+- depth:
+    - near_color: the color of the nearest objects
+    - far_color: the color of the fartest objects

@@ -17,6 +17,20 @@ raytracer:
     background:
         type: solid
         color: [255, 0, 0]
+    scene:
+        materials:
+            - type: flat
+              label: redish
+              color: [255, 0, 0]
+        objects:
+            - type: sphere
+              center: [0, 0, 2]
+              radius: 0.4
+              material: redish
+    settings:
+        integrators:
+            - type: flat
+            - type: normal_map
 ```
 
 ## Syntax
@@ -66,3 +80,10 @@ The scene background.
     - **color**
 - gradient
     - **colors**: up to 4 colors (more than that will be ignored), given clock-wise from the top left corner. Less than 4 colors will make the last one to be repeated in the remaining corners.
+
+### scene
+The scene elements.
+
+#### Attributes
+- **objects**
+- **materials**

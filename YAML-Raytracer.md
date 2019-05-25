@@ -84,12 +84,34 @@ The scene background.
 ### scene
 The scene elements.
 
+#### lights
+
+- **intensity**: light color, 3D vector in [0,255]
+- **type**: [point, spot, directional]
+
+##### Type-specific attributes
+- point
+    - position: light position, 3D vector
+- spot
+    - position: light position, 3D vector
+    - point_at: to where the source is pointing, 3D vector
+    - cutoff: main focus angle, float
+    - falloff: total angle, float
+- directional
+    - direction: light direction
+
 #### materials
-- **type**: [flat]
+- **type**: [flat, blinn]
 
 ##### Type-specific attributes
 - flat
     - color: the material color
+- blinn
+    - ambient: influence of the ambient light, 3D vector in [0,1]
+    - diffuse: influence of diffuse light, 3D vector in [0,1]
+    - specular: influence of specular light, 3D vector in [0,1]
+    - glossiness: plastic aspect, 3D vector in [0,1]
+    - mirror: how much this material reflects light (mirror-like effect), 3D vector in [0,1]
 
 #### objects
 

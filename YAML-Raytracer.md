@@ -115,14 +115,17 @@ The scene elements.
 
 #### objects
 
-- **type**: [sphere]
+- **type**: [sphere, triangle_mesh]
 - **material**: a label of some declared material
 
 ##### Type-specific attributes
 - sphere
     - radius: radius (float)
     - center: a vector
-
+- triangle_mesh
+    - obj_file: o .obj file having a mesh description
+    - clockwise
+    - compute_normals
 ### settings
 Running settings of the raytracer.
 

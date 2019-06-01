@@ -124,8 +124,13 @@ The scene elements.
     - center: a vector
 - triangle_mesh
     - obj_file: o .obj file having a mesh description
-    - clockwise
-    - compute_normals
+    - clockwise: if triangles specified in clockwise orientation
+    - compute_normals: force the computation of normals (applicable for obj_file specification)
+    - ntriangles: number of triangles
+    - indices: 2*ntriangles indices for the vertices of each triangle
+    - vertices: list of vertices
+    - normals: list of vertex normals
+
 ### settings
 Running settings of the raytracer.
 

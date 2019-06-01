@@ -43,6 +43,8 @@ example is a good view of this construction.
 #### Attributes
 - **camera**
 - **background**
+- **scene**
+- **settings**
 
 ### camera
 

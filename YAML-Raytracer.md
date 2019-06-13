@@ -146,3 +146,12 @@ The integrators to be run over the description. At least the following attribute
 - depth:
     - near_color: the color of the nearest objects
     - far_color: the color of the fartest objects
+
+## Misc elements
+### structure
+- type: [bvh, list]
+#### type-specific attributes
+- bvh
+    - max_prim_nodes: the maximum number of primitives in a leaf
+    - split_method: [middle, equal_counts]
+- list

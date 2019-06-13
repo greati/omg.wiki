@@ -117,7 +117,7 @@ The scene elements.
 
 #### objects
 
-- **type**: [sphere, triangle_mesh]
+- **type**: [sphere, triangle_mesh, aggregate]
 - **material**: a label of some declared material
 
 ##### Type-specific attributes
@@ -132,7 +132,10 @@ The scene elements.
     - indices: 2*ntriangles indices for the vertices of each triangle
     - vertices: list of vertices
     - normals: list of vertex normals
-
+- aggregate
+    - structure: a description of the acceleration structure (see below)
+    - objects: a list of objects
+    - label: a label
 ### settings
 Running settings of the raytracer.
 

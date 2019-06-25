@@ -119,6 +119,7 @@ The scene elements.
 
 - **type**: [sphere, triangle_mesh, aggregate]
 - **material**: a label of some declared material
+- **transform**: a list of transforms to be applied in the object (check misc elements for details)
 
 ##### Type-specific attributes
 - sphere
@@ -155,3 +156,20 @@ The integrators to be run over the description. At least the following attribute
     - max_prim_nodes: the maximum number of primitives in a leaf
     - split_method: [middle, equal_counts]
 - list
+
+### transform
+- type: [scale, rotation_x, rotation_y, rotation_z, rotation, translation]
+#### type-specific attributes
+- scale
+    - xyz: scale factors in each axis
+- rotation_x
+    - angle
+- rotation_y
+    - angle
+- rotation_z
+    - angle
+- rotation
+    - axis: rotation axis
+    - angle
+- translation
+    - delta: translation delta in each axis
